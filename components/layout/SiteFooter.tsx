@@ -77,8 +77,7 @@ export function SiteFooter() {
           </svg>
           <div aria-hidden="true" className="foot-mark mt-2">
             <p className="foot-word m-0 text-[clamp(56px,15.6vw,222px)] leading-[0.82] font-bold tracking-[-0.045em] whitespace-nowrap">
-              <span className="foot-word-solid block">LEVANTATE</span>
-              <span className="foot-word-dots block">LEVANTATE</span>
+              LEVANTATE
             </p>
           </div>
         </div>
