@@ -75,12 +75,12 @@ export function SiteFooter() {
               vectorEffect="non-scaling-stroke"
             />
           </svg>
-          <p
-            aria-hidden="true"
-            className="mt-2 mb-0 text-[clamp(56px,15.6vw,222px)] leading-[0.82] font-bold tracking-[-0.045em] whitespace-nowrap"
-          >
-            LEVANTATE
-          </p>
+          <div aria-hidden="true" className="foot-mark mt-2">
+            <p className="foot-word m-0 text-[clamp(56px,15.6vw,222px)] leading-[0.82] font-bold tracking-[-0.045em] whitespace-nowrap">
+              <span className="foot-word-solid block">LEVANTATE</span>
+              <span className="foot-word-dots block">LEVANTATE</span>
+            </p>
+          </div>
         </div>
 
         <div className="mt-9 flex flex-wrap justify-between gap-3 border-t border-night-line pt-5 text-[13px] text-on-night-dim">
